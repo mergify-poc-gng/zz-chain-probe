@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: chain-probe
+    conditions:
+      - base = main
+    actions:
+      merge:
+        method: merge
